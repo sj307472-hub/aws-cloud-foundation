@@ -1,0 +1,5 @@
+{
+    "UserId": "AIDA6P3MAX2BQKHJ5QMJE",
+    "Account": "996122082947",
+    "Arn": "arn:aws:iam::996122082947:user/admin-user"
+}
