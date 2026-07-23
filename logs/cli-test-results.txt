@@ -1,0 +1,4 @@
+=== 1. Testing Allowed Read Action (s3 ls) ===
+
+=== 2. Testing Denied Write Action (s3 mb) ===
+make_bucket failed: s3://test-bucket-least-privilege-1784841720 An error occurred (AccessDenied) when calling the CreateBucket operation: User: arn:aws:iam::996122082947:user/s3-test-user is not authorized to perform: s3:CreateBucket on resource: "arn:aws:s3:::test-bucket-least-privilege-1784841720" because no identity-based policy allows the s3:CreateBucket action
